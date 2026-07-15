@@ -77,11 +77,15 @@ The following analyses were performed:
 - Revenue was concentrated among a relatively small group of high-value customers.
 
 ## Project Files
-- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail%20Final%20Script.sql">Online Retail SQL Script>/a<
-- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online%20Retail%20Analysis%20Documentation.pdf">Online Retail Documentation>/a<
-- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail_Dashboard.pbix">Power BI Dashboard>/a<
-- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail_img.pdf">Dashboard Image>/a<
-- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online%20Retail%20Summary%20Report.pdf">Summary Report>/a<
+- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail%20Final%20Script.sql">Online Retail SQL Script</a>
+  
+- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online%20Retail%20Analysis%20Documentation.pdf">Online Retail Documentation</a>
+  
+- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail_Dashboard.pbix">Power BI Dashboard</a>
+  
+- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online_Retail_img.pdf">Dashboard Image</a>
+
+- <a href="https://github.com/Ess-KE/Online-Retail-Sales-Analysis/blob/main/Online%20Retail%20Summary%20Report.pdf">Summary Report</a>
 
 ## Skills Demonstrated
 - SQL Querying
